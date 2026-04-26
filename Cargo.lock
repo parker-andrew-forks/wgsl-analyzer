@@ -431,7 +431,7 @@ dependencies = [
  "expect-test",
  "la-arena",
  "rowan",
- "rustc-hash 2.1.1",
+ "rustc-hash 2.1.2",
  "salsa",
  "smallvec",
  "smol_str",
@@ -450,7 +450,7 @@ dependencies = [
  "hir-def",
  "itertools",
  "la-arena",
- "rustc-hash 2.1.1",
+ "rustc-hash 2.1.2",
  "salsa",
  "smallvec",
  "syntax",
@@ -571,7 +571,7 @@ dependencies = [
  "naga 28.0.0 (registry+https://github.com/rust-lang/crates.io-index)",
  "naga 28.0.0 (git+https://github.com/gfx-rs/wgpu?rev=2b8b5f7cdc1872a412371fc458b100de4d88068d)",
  "rowan",
- "rustc-hash 2.1.1",
+ "rustc-hash 2.1.2",
  "salsa",
  "smallvec",
  "smol_str",
@@ -594,7 +594,7 @@ dependencies = [
  "ide-db",
  "itertools",
  "rowan",
- "rustc-hash 2.1.1",
+ "rustc-hash 2.1.2",
  "smallvec",
  "smol_str",
  "stdx 0.0.0",
@@ -611,7 +611,7 @@ dependencies = [
  "hir-ty",
  "itertools",
  "rowan",
- "rustc-hash 2.1.1",
+ "rustc-hash 2.1.2",
  "salsa",
  "vfs",
 ]
@@ -1310,9 +1310,9 @@ checksum = "08d43f7aa6b08d49f382cde6a7982047c3426db949b1424bc4b7ec9ae12c6ce2"
 
 [[package]]
 name = "rustc-hash"
-version = "2.1.1"
+version = "2.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "357703d41365b4b27c590e3ed91eabb1b663f07c4c084095e60cbed4362dff0d"
+checksum = "94300abf3f1ae2e2b8ffb7b58043de3d399c73fa6f4b73826402a5c457614dbe"
 
 [[package]]
 name = "rustversion"
@@ -1562,7 +1562,7 @@ dependencies = [
  "dissimilar",
  "paths",
  "profile",
- "rustc-hash 2.1.1",
+ "rustc-hash 2.1.2",
  "stdx 0.0.0",
  "text-size",
 ]
@@ -1795,7 +1795,7 @@ dependencies = [
  "indexmap 2.12.1",
  "nohash-hasher",
  "paths",
- "rustc-hash 2.1.1",
+ "rustc-hash 2.1.2",
  "stdx 0.0.0 (git+https://github.com/rust-lang/rust-analyzer?rev=a31e10a2fdc585e9d7ea0857cacfd322dd478070)",
  "tracing",
 ]
@@ -1809,7 +1809,7 @@ dependencies = [
  "notify",
  "paths",
  "rayon",
- "rustc-hash 2.1.1",
+ "rustc-hash 2.1.2",
  "stdx 0.0.0",
  "tracing",
  "vfs",
@@ -1825,7 +1825,7 @@ dependencies = [
  "notify",
  "paths",
  "rayon",
- "rustc-hash 2.1.1",
+ "rustc-hash 2.1.2",
  "stdx 0.0.0 (git+https://github.com/rust-lang/rust-analyzer?rev=a31e10a2fdc585e9d7ea0857cacfd322dd478070)",
  "tracing",
  "vfs",
@@ -1917,7 +1917,7 @@ dependencies = [
  "num_cpus",
  "parking_lot 0.12.5",
  "paths",
- "rustc-hash 2.1.1",
+ "rustc-hash 2.1.2",
  "salsa",
  "semver",
  "serde",
