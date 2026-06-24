@@ -448,7 +448,7 @@ dependencies = [
  "either",
  "expect-test",
  "hir-def",
- "itertools",
+ "itertools 0.15.0",
  "la-arena",
  "rustc-hash 2.1.1",
  "salsa",
@@ -565,7 +565,7 @@ dependencies = [
  "hir-ty",
  "ide-completion",
  "ide-db",
- "itertools",
+ "itertools 0.15.0",
  "line-index",
  "naga 27.0.3",
  "naga 28.0.0 (registry+https://github.com/rust-lang/crates.io-index)",
@@ -592,7 +592,7 @@ dependencies = [
  "hir-def",
  "hir-ty",
  "ide-db",
- "itertools",
+ "itertools 0.15.0",
  "rowan",
  "rustc-hash 2.1.1",
  "smallvec",
@@ -609,7 +609,7 @@ dependencies = [
  "base-db",
  "hir-def",
  "hir-ty",
- "itertools",
+ "itertools 0.15.0",
  "rowan",
  "rustc-hash 2.1.1",
  "salsa",
@@ -693,6 +693,15 @@ name = "itertools"
 version = "0.14.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2b192c782037fadd9cfa75548310488aabdbf3d2da73885b31bd0abd03351285"
+dependencies = [
+ "either",
+]
+
+[[package]]
+name = "itertools"
+version = "0.15.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8b4baf93f58d4425749ca49a51c50ebab072c5df6994d08fed93541c331481dc"
 dependencies = [
  "either",
 ]
@@ -1478,7 +1487,7 @@ version = "0.0.0"
 dependencies = [
  "backtrace",
  "crossbeam-channel",
- "itertools",
+ "itertools 0.15.0",
  "jod-thread",
  "libc",
  "miow",
@@ -1493,7 +1502,7 @@ source = "git+https://github.com/rust-lang/rust-analyzer?rev=a31e10a2fdc585e9d7e
 dependencies = [
  "crossbeam-channel",
  "crossbeam-utils",
- "itertools",
+ "itertools 0.14.0",
  "jod-thread",
  "libc",
  "miow",
@@ -1539,7 +1548,7 @@ name = "syntax"
 version = "0.0.0"
 dependencies = [
  "either",
- "itertools",
+ "itertools 0.15.0",
  "parser",
  "rowan",
  "smol_str",
@@ -1908,7 +1917,7 @@ dependencies = [
  "ide",
  "ide-completion",
  "ide-db",
- "itertools",
+ "itertools 0.15.0",
  "line-index",
  "lsp-server",
  "lsp-types",
@@ -1950,7 +1959,7 @@ version = "0.2.0"
 source = "git+https://github.com/wgsl-tooling-wg/wesl-rs#7fb4343435671d0966f7084b466aa5bce086ef7c"
 dependencies = [
  "half",
- "itertools",
+ "itertools 0.14.0",
  "num-traits",
 ]
 
